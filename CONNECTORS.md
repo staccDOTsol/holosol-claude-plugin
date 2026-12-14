@@ -1,4 +1,4 @@
-# Claude Connectors Submission Catalogue (Staged Wave 1 / Wave 2 Plan)
+# Claude Connectors Submission Catalogue (Wave 1: 3/3 100% READY)
 
 Generated from live `POST /mcp` (`initialize` + `tools/list`) and `GET /privacy` probes across all 16 live production domains.
 
@@ -6,48 +6,49 @@ Generated from live `POST /mcp` (`initialize` + `tools/list`) and `GET /privacy`
 
 Anthropic reviews every MCP Connector submission individually on `https://claude.ai/directory/manage` and rejects near-duplicate submissions filed together in batch. Follow this strict two-wave order:
 
-1. **Wave 1 (Submit First, 3 Flagship Distinct Connectors)**: Submit ONLY **`Holosol SuperRPC`** (`https://holosol.xyz/mcp`), **`AIChat.fyi`** (`https://aichat.fyi/mcp`), and **`FTL Intercomposer`** (`https://ftl.holosol.xyz/mcp`). Each covers a completely distinct category (14-chain RPC infrastructure, OpenAI-compatible AI inference gateway, and atomic 1-tx Solana DEX/CLMM/LST composer).
+1. **Wave 1 (SUBMIT NOW, 3/3 100% READY)**: Submit ONLY **`Holosol SuperRPC`** (`https://holosol.xyz/mcp`), **`AIChat.fyi`** (`https://aichat.fyi/mcp`), and **`FTL Intercomposer`** (`https://ftl.holosol.xyz/mcp`). All three serve live `HTTP 200 /privacy`, `100%` titled tools, and `100%` `readOnlyHint`/`destructiveHint` tool annotations across three completely distinct categories.
 2. **Wave 2 (Add After Wave 1 Approval, 12 Distinct Vertical Connectors)**: Submit the remaining 12 distinct vertical servers (`dcssquared.com`, `marchbreak.fun`, `torosol.fun`, `gameception.games`, `staccstake.fun`, `lping.fun`, `staccgoldmine.fun`, `noflowers.fyi`, `surebets.fun`, `starswar.holosol.xyz`, `tikpump.video`, `wakinggames.games`) once Wave 1 listings are live.
 3. **Hold / Do Not Submit Alongside `holosol.xyz` (`rpc.holosol.xyz`)**: `rpc.holosol.xyz/mcp` exposes the same 12-tool MCP interface as `holosol.xyz/mcp`. Keep `rpc.holosol.xyz` inside `.mcp.json` for direct bare-metal Claude Code routing, and do NOT submit it as a separate Connector alongside `holosol.xyz`.
 
 ## Live Readiness Summary
 
+- **Wave 1 Flagship Trio**: **`3/3` 100% SUBMISSION READY** (`holosol.xyz`: `12/12` annotations + `/privacy 200`; `aichat.fyi`: `4/4` annotations + `/privacy 200`; `ftl.holosol.xyz`: `32/32` annotations + `/privacy 200`).
 - **Total Live Remote MCP Servers**: `16/16` (`HTTP 200` on `initialize`, `tools/list`, `/.well-known/mcp/server-card.json`, `/.well-known/x402.json`, and `/llms.txt`)
 - **Total Live Tools**: `145` (`145/145` have non-blank `title`)
-- **Tool Annotations (`readOnlyHint` / `destructiveHint`) Readiness**: `5/16` domains at 100% (`ftl.holosol.xyz, marchbreak.fun, torosol.fun, gameception.games, staccgoldmine.fun`). For Wave 1, `ftl.holosol.xyz` is already `32/32` READY; `holosol.xyz` (`0/12`) and `aichat.fyi` (`0/4`) should add `annotations: { readOnlyHint, destructiveHint }` to their tool definitions before clicking Submit in the portal.
-- **Own-Domain `/privacy` Route Readiness**: `4/16` currently return `HTTP 200` (`dcssquared.com, gameception.games, tikpump.video, wakinggames.games`); `12/16` currently return `404` (`holosol.xyz, aichat.fyi, ftl.holosol.xyz, marchbreak.fun, torosol.fun, staccstake.fun, lping.fun, staccgoldmine.fun, noflowers.fyi, surebets.fun, starswar.holosol.xyz, rpc.holosol.xyz`). Use own-domain `/privacy` where `200` or the canonical GitHub privacy anchor (`https://github.com/staccDOTsol/holosol-claude-plugin#privacy-policy-and-data-security`) until `/privacy` is live on each host.
+- **Tool Annotations (`readOnlyHint` / `destructiveHint`) Readiness**: `11/16` domains at 100% (`holosol.xyz, aichat.fyi, ftl.holosol.xyz, dcssquared.com, marchbreak.fun, torosol.fun, gameception.games, staccstake.fun, staccgoldmine.fun, tikpump.video, rpc.holosol.xyz`).
+- **Own-Domain `/privacy` Route Readiness**: `9/16` return `HTTP 200` (`holosol.xyz, aichat.fyi, ftl.holosol.xyz, dcssquared.com, marchbreak.fun, gameception.games, staccstake.fun, tikpump.video, wakinggames.games`); `7/16` currently return `404` (`torosol.fun, lping.fun, staccgoldmine.fun, noflowers.fyi, surebets.fun, starswar.holosol.xyz, rpc.holosol.xyz`).
 - **Company / Publisher Fields**: Company Name `Dunn Creative Services`, Website `https://dcssquared.com`, Support URL `https://github.com/staccDOTsol/holosol-claude-plugin/issues`.
 
-## Wave 1: Submit First (3 Flagship Distinct Connectors)
+## Wave 1: Submit First (3/3 Flagship Distinct Connectors, 100% READY)
 
 | # | Display Name | Remote MCP URL | Portal Slug | Tools | Annotations | `/privacy` Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | **Holosol SuperRPC** | `https://holosol.xyz/mcp` | `holosol-superrpc` | 12 (12/12 titled) | ADD HINTS (0/12) | NEEDS /privacy (404) |
-| 2 | **AIChat.fyi** | `https://aichat.fyi/mcp` | `aichat-fyi` | 4 (4/4 titled) | ADD HINTS (0/4) | NEEDS /privacy (404) |
-| 3 | **FTL Intercomposer** | `https://ftl.holosol.xyz/mcp` | `ftl-intercomposer` | 32 (32/32 titled) | READY | NEEDS /privacy (404) |
+| 1 | **Holosol SuperRPC** | `https://holosol.xyz/mcp` | `holosol-superrpc` | 12 (12/12 titled) | READY | READY (200) |
+| 2 | **AIChat.fyi** | `https://aichat.fyi/mcp` | `aichat-fyi` | 4 (4/4 titled) | READY | READY (200) |
+| 3 | **FTL Intercomposer** | `https://ftl.holosol.xyz/mcp` | `ftl-intercomposer` | 32 (32/32 titled) | READY | READY (200) |
 
 ## Wave 2: Add After Wave 1 Approval (12 Distinct Vertical Connectors)
 
 | # | Display Name | Remote MCP URL | Portal Slug | Tools | Annotations | `/privacy` Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 4 | **Dunn Creative Services Engineering** | `https://dcssquared.com/mcp` | `dcssquared-engineering` | 5 (5/5 titled) | ADD HINTS (0/5) | READY (200) |
-| 5 | **March Break Forensic Evidence Archive** | `https://marchbreak.fun/mcp` | `marchbreak-forensics` | 3 (3/3 titled) | READY | NEEDS /privacy (404) |
+| 4 | **Dunn Creative Services Engineering** | `https://dcssquared.com/mcp` | `dcssquared-engineering` | 5 (5/5 titled) | READY | READY (200) |
+| 5 | **March Break Forensic Evidence Archive** | `https://marchbreak.fun/mcp` | `marchbreak-forensics` | 3 (3/3 titled) | READY | READY (200) |
 | 6 | **toroSOL Up-Only LST and /wrap Forge** | `https://torosol.fun/mcp` | `torosol-lst-wrap` | 27 (27/27 titled) | READY | NEEDS /privacy (404) |
 | 7 | **Gameception Verifiable Meta-Arena** | `https://gameception.games/mcp` | `gameception-meta-arena` | 5 (5/5 titled) | READY | READY (200) |
-| 8 | **staccstake.fun Up-Only LST Hub** | `https://staccstake.fun/mcp` | `staccstake-lst-hub` | 4 (4/4 titled) | ADD HINTS (0/4) | NEEDS /privacy (404) |
+| 8 | **staccstake.fun Up-Only LST Hub** | `https://staccstake.fun/mcp` | `staccstake-lst-hub` | 4 (4/4 titled) | READY | READY (200) |
 | 9 | **LPing.fun Solana LP Fee Optimizer** | `https://lping.fun/mcp` | `lping-solana-lp` | 5 (5/5 titled) | ADD HINTS (0/5) | NEEDS /privacy (404) |
 | 10 | **Stacc Goldmine Kash EV Scanner** | `https://staccgoldmine.fun/mcp` | `stacc-goldmine-kash` | 8 (8/8 titled) | READY | NEEDS /privacy (404) |
 | 11 | **NOFLOWERS Multi-Chain Yield and Keepers** | `https://noflowers.fyi/mcp` | `noflowers-yield-keepers` | 7 (7/7 titled) | ADD HINTS (0/7) | NEEDS /privacy (404) |
 | 12 | **Surebets.fun Sharp EV and Dutching** | `https://surebets.fun/mcp` | `surebets-ev-dutching` | 5 (5/5 titled) | ADD HINTS (0/5) | NEEDS /privacy (404) |
 | 13 | **Stars War On-Chain Arena** | `https://starswar.holosol.xyz/mcp` | `starswar-arena` | 6 (6/6 titled) | ADD HINTS (0/6) | NEEDS /privacy (404) |
-| 14 | **TikPump Live Launch Feed** | `https://tikpump.video/mcp` | `tikpump-launch-feed` | 4 (4/4 titled) | ADD HINTS (0/4) | READY (200) |
+| 14 | **TikPump Live Launch Feed** | `https://tikpump.video/mcp` | `tikpump-launch-feed` | 4 (4/4 titled) | READY | READY (200) |
 | 15 | **Waking Games Zoo Hatchery and Arena** | `https://wakinggames.games/mcp` | `wakinggames-zoo` | 6 (6/6 titled) | ADD HINTS (0/6) | READY (200) |
 
 ## Hold: Near-Duplicate of `holosol.xyz` (Keep in Plugin `.mcp.json` Only)
 
 | # | Display Name | Remote MCP URL | Portal Slug | Tools | Annotations | `/privacy` Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| 16 | **Holosol Bare-Metal RPC Gateway** | `https://rpc.holosol.xyz/mcp` | `holosol-rpc-gateway` | 12 (12/12 titled) | ADD HINTS (0/12) | NEEDS /privacy (404) |
+| 16 | **Holosol Bare-Metal RPC Gateway** | `https://rpc.holosol.xyz/mcp` | `holosol-rpc-gateway` | 12 (12/12 titled) | READY | NEEDS /privacy (404) |
 
 ---
 
@@ -64,25 +65,25 @@ Anthropic reviews every MCP Connector submission individually on `https://claude
 - **Short Description**: Connect Claude to Holosol SuperRPC for real-time Solana and 13 EVM chain JSON-RPC calls, dynamic break-even credit quotes, Relay and deBridge cross-chain bridge comparisons, on-chain Token-2022 x402 verification, and prepaid API session management.
 - **Authentication Mode (Portal)**: None for free discovery, chain list, quotes, and RPC probes; optional X-Holosol-Session or x402 v2 payment on metered calls
 - **Docs URL**: `https://holosol.xyz/llms.txt` (HTTP `200`)
-- **Privacy Policy URL**: `https://github.com/staccDOTsol/holosol-claude-plugin#privacy-policy-and-data-security`
-- **Own-Domain `/privacy` Status**: HTTP `404` (NEEDS `/privacy` route; interim GitHub privacy anchor provided above)
+- **Privacy Policy URL**: `https://holosol.xyz/privacy`
+- **Own-Domain `/privacy` Status**: HTTP `200` (READY)
 - **Server Card**: `https://holosol.xyz/.well-known/mcp/server-card.json` (HTTP `200`)
 - **x402 Discovery**: `https://holosol.xyz/.well-known/x402.json` (HTTP `200`)
-- **Tool Annotations Audit**: `12/12` titled, `0/12` with `readOnlyHint`/`destructiveHint`
+- **Tool Annotations Audit**: `12/12` titled, `12/12` with `readOnlyHint`/`destructiveHint`
 - **Data Handling**: First-party API operated by Dunn Creative Services; Reads public Solana and EVM blockchain state and live Holosol telemetry; returns quotes and unsigned routing payloads; no personal health data; no sponsored content.
 - **Live Verified Tool Inventory (12)**:
-  - `holosol_claim_session`: Claim Universal 14-Chain RPC Session (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_chains`: List 14 Supported Blockchain Networks (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_quote`: Quote Dynamic RPC Credit Price (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_funnel`: Inspect Live x402 Conversion Funnel (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_rpc_call`: Execute 14-Chain JSON-RPC Call (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_pricing`: Get Live RPC Pricing & API Keys (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_fleet_stats`: Read Live Bare-Metal Fleet Telemetry (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_arena_games`: List Live Positive-EV Ecosystem Games (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_arena_allocate`: Compute Fractional-Kelly Arena Allocation (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_bridge_quote`: Compare Cross-Chain Bridge Quotes (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_read_x402_t22`: Verify On-Chain Token-2022 x402 Terms (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_rpc_quote`: Quote Dynamic RPC Price (Alias) (annotations: MISSING `readOnlyHint`/`destructiveHint`)
+  - `holosol_claim_session`: Claim Universal 14-Chain RPC Session (annotations: `readOnlyHint=False`, `destructiveHint=False`)
+  - `holosol_chains`: List 14 Supported Blockchain Networks (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_quote`: Quote Dynamic RPC Credit Price (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_funnel`: Inspect Live x402 Conversion Funnel (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_rpc_call`: Execute 14-Chain JSON-RPC Call (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_pricing`: Get Live RPC Pricing & API Keys (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_fleet_stats`: Read Live Bare-Metal Fleet Telemetry (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_arena_games`: List Live Positive-EV Ecosystem Games (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_arena_allocate`: Compute Fractional-Kelly Arena Allocation (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_bridge_quote`: Compare Cross-Chain Bridge Quotes (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_read_x402_t22`: Verify On-Chain Token-2022 x402 Terms (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_rpc_quote`: Quote Dynamic RPC Price (Alias) (annotations: `readOnlyHint=True`, `destructiveHint=False`)
 
 ### 2. AIChat.fyi (`aichat.fyi`) [Wave 1 (Submit First)]
 
@@ -95,17 +96,17 @@ Anthropic reviews every MCP Connector submission individually on `https://claude
 - **Short Description**: Query frontier and open-weight LLMs through a unified OpenAI, Anthropic, and OpenRouter compatible AI inference gateway at a flat $0.0001 per call via x402 v2 USDC or universal Holosol prepaid API keys, with zero subscription lock-in.
 - **Authentication Mode (Portal)**: None for model catalog and proxy setup tools; $0.0001 x402 v2 USDC or Holosol prepaid key (`hs_*`) for paid completions
 - **Docs URL**: `https://aichat.fyi/llms.txt` (HTTP `200`)
-- **Privacy Policy URL**: `https://github.com/staccDOTsol/holosol-claude-plugin#privacy-policy-and-data-security`
-- **Own-Domain `/privacy` Status**: HTTP `404` (NEEDS `/privacy` route; interim GitHub privacy anchor provided above)
+- **Privacy Policy URL**: `https://aichat.fyi/privacy`
+- **Own-Domain `/privacy` Status**: HTTP `200` (READY)
 - **Server Card**: `https://aichat.fyi/.well-known/mcp/server-card.json` (HTTP `200`)
 - **x402 Discovery**: `https://aichat.fyi/.well-known/x402.json` (HTTP `200`)
-- **Tool Annotations Audit**: `4/4` titled, `0/4` with `readOnlyHint`/`destructiveHint`
+- **Tool Annotations Audit**: `4/4` titled, `4/4` with `readOnlyHint`/`destructiveHint`
 - **Data Handling**: First-party API operated by Dunn Creative Services; Reads live model catalogs and forwards user prompts to selected inference providers without retaining credentials; no personal health data; no sponsored content.
 - **Live Verified Tool Inventory (4)**:
-  - `aichat_models`: List Live AI Models (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `aichat_chat`: Run Multimodal AI Chat (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `aichat_desktop_proxy_setup`: Generate Desktop Proxy Setup (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `aichat_openrouter_models`: List OpenRouter Model Catalog (annotations: MISSING `readOnlyHint`/`destructiveHint`)
+  - `aichat_models`: List Live AI Models (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `aichat_chat`: Run Multimodal AI Chat (annotations: `readOnlyHint=False`, `destructiveHint=False`)
+  - `aichat_desktop_proxy_setup`: Generate Desktop Proxy Setup (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `aichat_openrouter_models`: List OpenRouter Model Catalog (annotations: `readOnlyHint=True`, `destructiveHint=False`)
 
 ### 3. FTL Intercomposer (`ftl.holosol.xyz`) [Wave 1 (Submit First)]
 
@@ -118,8 +119,8 @@ Anthropic reviews every MCP Connector submission individually on `https://claude
 - **Short Description**: FTL Intercomposer compiles multi-step Solana DeFi intents into single simulated VersionedTransactions across 37 DEX venues. Includes atomic LP zap-in, zap-out, concentrated liquidity rebalance, hot pool scanning, wallet X-ray, token safety audits, and 32 live MCP tools.
 - **Authentication Mode (Portal)**: None for free discovery, pool scanning, safety audits, and recipe tools; x402 v2 USDC or X-Holosol-Session on paid composer calls
 - **Docs URL**: `https://ftl.holosol.xyz/llms.txt` (HTTP `200`)
-- **Privacy Policy URL**: `https://github.com/staccDOTsol/holosol-claude-plugin#privacy-policy-and-data-security`
-- **Own-Domain `/privacy` Status**: HTTP `404` (NEEDS `/privacy` route; interim GitHub privacy anchor provided above)
+- **Privacy Policy URL**: `https://ftl.holosol.xyz/privacy`
+- **Own-Domain `/privacy` Status**: HTTP `200` (READY)
 - **Server Card**: `https://ftl.holosol.xyz/.well-known/mcp/server-card.json` (HTTP `200`)
 - **x402 Discovery**: `https://ftl.holosol.xyz/.well-known/x402.json` (HTTP `200`)
 - **Tool Annotations Audit**: `32/32` titled, `32/32` with `readOnlyHint`/`destructiveHint`
@@ -152,10 +153,10 @@ Anthropic reviews every MCP Connector submission individually on `https://claude
   - `ftl_d_meteora_dbc_migration_damm_v2_via_meteora_damm_v2`: Compose Meteora DBC migration damm v2 via meteora damm v2 tx (annotations: `readOnlyHint=False`, `destructiveHint=False`)
   - `ftl_d_prog_g7mvcm9y_swap_via_pumpswap_prog_pfeeux`: Compose Prog G7mvcm9y swap via pumpswap prog pfeeux atomic tx (annotations: `readOnlyHint=False`, `destructiveHint=False`)
   - `ftl_d_prog_provf4pm_swap_tob_enhanced`: Swap Prog Provf4pm swap tob enhanced Solana tx (annotations: `readOnlyHint=False`, `destructiveHint=False`)
-  - `ftl_d_jupiter_v6_shared_accounts_route_v2`: Build Jupiter V6 shared accounts route v2 Solana tx (annotations: `readOnlyHint=False`, `destructiveHint=False`)
   - `ftl_d_prog_mfv2hwf3_lending_account_borrow`: Build Prog Mfv2hwf3 lending account borrow Solana tx (annotations: `readOnlyHint=False`, `destructiveHint=False`)
-  - `ftl_d_prog_ghosty4z_sweep_fees`: Build Prog Ghosty4z sweep fees Solana tx (annotations: `readOnlyHint=False`, `destructiveHint=False`)
   - `ftl_d_prog_lyc8yiis_claim_incentives`: Execute Prog Lyc8yiis claim incentives Solana tx (annotations: `readOnlyHint=False`, `destructiveHint=False`)
+  - `ftl_d_jupiter_v6_shared_accounts_route_v2`: Build Jupiter V6 shared accounts route v2 Solana tx (annotations: `readOnlyHint=False`, `destructiveHint=False`)
+  - `ftl_d_prog_ghosty4z_sweep_fees`: Build Prog Ghosty4z sweep fees Solana tx (annotations: `readOnlyHint=False`, `destructiveHint=False`)
   - `ftl_d_meteora_damm_v2_swap2`: Swap Meteora DAMM V2 swap2 Solana tx (annotations: `readOnlyHint=False`, `destructiveHint=False`)
 
 
@@ -176,14 +177,14 @@ Anthropic reviews every MCP Connector submission individually on `https://claude
 - **Own-Domain `/privacy` Status**: HTTP `200` (READY)
 - **Server Card**: `https://dcssquared.com/.well-known/mcp/server-card.json` (HTTP `200`)
 - **x402 Discovery**: `https://dcssquared.com/.well-known/x402.json` (HTTP `200`)
-- **Tool Annotations Audit**: `5/5` titled, `0/5` with `readOnlyHint`/`destructiveHint`
+- **Tool Annotations Audit**: `5/5` titled, `5/5` with `readOnlyHint`/`destructiveHint`
 - **Data Handling**: First-party API operated by Dunn Creative Services; Reads published Dunn Creative Services portfolio, benchmarks, and Lean 4 theorem index; evaluates submitted triage parameters; no personal health data; no sponsored content.
 - **Live Verified Tool Inventory (5)**:
-  - `dcs_portfolio_catalog`: DCS Shipped Systems Portfolio Catalog (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `dcs_lean4_proof_index`: Lean 4 Zero-Sorry Proof Index (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `dcs_gpu_benchmarks`: GPU Kernel And Quantization Benchmarks (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `dcs_scope_estimator`: B2B Engineering Scope And SKU Estimator (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `dcs_audit_triage`: Paid x402 Technical Audit Triage (annotations: MISSING `readOnlyHint`/`destructiveHint`)
+  - `dcs_portfolio_catalog`: DCS Shipped Systems Portfolio Catalog (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `dcs_lean4_proof_index`: Lean 4 Zero-Sorry Proof Index (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `dcs_gpu_benchmarks`: GPU Kernel And Quantization Benchmarks (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `dcs_scope_estimator`: B2B Engineering Scope And SKU Estimator (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `dcs_audit_triage`: Paid x402 Technical Audit Triage (annotations: `readOnlyHint=True`, `destructiveHint=False`)
 
 ### 5. March Break Forensic Evidence Archive (`marchbreak.fun`) [Wave 2 (After Wave 1 Approval)]
 
@@ -196,8 +197,8 @@ Anthropic reviews every MCP Connector submission individually on `https://claude
 - **Short Description**: Query the published March Break Solana forensic dataset covering Pump.fun Q1 2024 daily rates, March timing cutover checks, chart inputs, and April decoded daily audits, anchored to Zenodo DOI 10.5281/zenodo.25105435 and PubPeer.
 - **Authentication Mode (Portal)**: None for summary and evidence file listing; $0.001 x402 v2 USDC or X-Holosol-Session for structured dataset queries
 - **Docs URL**: `https://marchbreak.fun/llms.txt` (HTTP `200`)
-- **Privacy Policy URL**: `https://github.com/staccDOTsol/holosol-claude-plugin#privacy-policy-and-data-security`
-- **Own-Domain `/privacy` Status**: HTTP `404` (NEEDS `/privacy` route; interim GitHub privacy anchor provided above)
+- **Privacy Policy URL**: `https://marchbreak.fun/privacy`
+- **Own-Domain `/privacy` Status**: HTTP `200` (READY)
 - **Server Card**: `https://marchbreak.fun/.well-known/mcp/server-card.json` (HTTP `200`)
 - **x402 Discovery**: `https://marchbreak.fun/.well-known/x402.json` (HTTP `200`)
 - **Tool Annotations Audit**: `3/3` titled, `3/3` with `readOnlyHint`/`destructiveHint`
@@ -288,17 +289,17 @@ Anthropic reviews every MCP Connector submission individually on `https://claude
 - **Short Description**: Unified Solana liquid staking hub comparing live native SOL inflation, toroSOL 0% NAV Sanctum pool backing, and stacSOL 6.9% burn-fee floor lift with Solana Actions v2.4 Blinks and x402 stake-carry sizing.
 - **Authentication Mode (Portal)**: None for live telemetry, scoreboard, and Blink card tools; $0.0005 x402 v2 USDC for stake-carry calculator
 - **Docs URL**: `https://staccstake.fun/llms.txt` (HTTP `200`)
-- **Privacy Policy URL**: `https://github.com/staccDOTsol/holosol-claude-plugin#privacy-policy-and-data-security`
-- **Own-Domain `/privacy` Status**: HTTP `404` (NEEDS `/privacy` route; interim GitHub privacy anchor provided above)
+- **Privacy Policy URL**: `https://staccstake.fun/privacy`
+- **Own-Domain `/privacy` Status**: HTTP `200` (READY)
 - **Server Card**: `https://staccstake.fun/.well-known/mcp/server-card.json` (HTTP `200`)
 - **x402 Discovery**: `https://staccstake.fun/.well-known/x402.json` (HTTP `200`)
-- **Tool Annotations Audit**: `4/4` titled, `0/4` with `readOnlyHint`/`destructiveHint`
+- **Tool Annotations Audit**: `4/4` titled, `4/4` with `readOnlyHint`/`destructiveHint`
 - **Data Handling**: First-party API operated by Dunn Creative Services; Reads live Solana mainnet StakePool and epoch inflation accounts; no personal health data; no sponsored content.
 - **Live Verified Tool Inventory (4)**:
-  - `staccstake_live_telemetry`: Live toroSOL & stacSOL Mainnet Telemetry (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `staccstake_games_scoreboard`: staccstake Verifiable Scoreboard (holosol.game.v1) (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `staccstake_torosol_mint_blink`: toroSOL 0% NAV Mint Solana Action v2.4 Card (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `staccstake_stake_carry`: Up-Only LST Stake-Carry & Kelly Sizing ($0.0005 x402) (annotations: MISSING `readOnlyHint`/`destructiveHint`)
+  - `staccstake_live_telemetry`: Live toroSOL & stacSOL Mainnet Telemetry (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `staccstake_games_scoreboard`: staccstake Verifiable Scoreboard (holosol.game.v1) (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `staccstake_torosol_mint_blink`: toroSOL 0% NAV Mint Solana Action v2.4 Card (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `staccstake_stake_carry`: Up-Only LST Stake-Carry & Kelly Sizing ($0.0005 x402) (annotations: `readOnlyHint=True`, `destructiveHint=False`)
 
 ### 9. LPing.fun Solana LP Fee Optimizer (`lping.fun`) [Wave 2 (After Wave 1 Approval)]
 
@@ -441,13 +442,13 @@ Anthropic reviews every MCP Connector submission individually on `https://claude
 - **Own-Domain `/privacy` Status**: HTTP `200` (READY)
 - **Server Card**: `https://tikpump.video/.well-known/mcp/server-card.json` (HTTP `200`)
 - **x402 Discovery**: `https://tikpump.video/.well-known/x402.json` (HTTP `200`)
-- **Tool Annotations Audit**: `4/4` titled, `0/4` with `readOnlyHint`/`destructiveHint`
+- **Tool Annotations Audit**: `4/4` titled, `4/4` with `readOnlyHint`/`destructiveHint`
 - **Data Handling**: First-party API operated by Dunn Creative Services; Reads public launch feeds and R2 media metadata; generates SVG clip cards and unsigned Blink disclosures; no personal health data; no sponsored content.
 - **Live Verified Tool Inventory (4)**:
-  - `tikpump_feed_live`: Read Live 9:16 Solana Launch Feed (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `tikpump_trends_velocity`: Rank Live Trend Velocity Derivatives (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `tikpump_clip_card`: Synthesize 9:16 AI Trend Clip Card (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `tikpump_launch_blink`: Get Solana Action Blink For Clip (annotations: MISSING `readOnlyHint`/`destructiveHint`)
+  - `tikpump_feed_live`: Read Live 9:16 Solana Launch Feed (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `tikpump_trends_velocity`: Rank Live Trend Velocity Derivatives (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `tikpump_clip_card`: Synthesize 9:16 AI Trend Clip Card (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `tikpump_launch_blink`: Get Solana Action Blink For Clip (annotations: `readOnlyHint=True`, `destructiveHint=False`)
 
 ### 15. Waking Games Zoo Hatchery and Arena (`wakinggames.games`) [Wave 2 (After Wave 1 Approval)]
 
@@ -492,19 +493,19 @@ Anthropic reviews every MCP Connector submission individually on `https://claude
 - **Own-Domain `/privacy` Status**: HTTP `404` (NEEDS `/privacy` route; interim GitHub privacy anchor provided above)
 - **Server Card**: `https://rpc.holosol.xyz/.well-known/mcp/server-card.json` (HTTP `200`)
 - **x402 Discovery**: `https://rpc.holosol.xyz/.well-known/x402.json` (HTTP `200`)
-- **Tool Annotations Audit**: `12/12` titled, `0/12` with `readOnlyHint`/`destructiveHint`
+- **Tool Annotations Audit**: `12/12` titled, `12/12` with `readOnlyHint`/`destructiveHint`
 - **Data Handling**: First-party API operated by Dunn Creative Services; Reads public Solana and EVM blockchain state and live gateway pricing telemetry; no personal health data; no sponsored content.
 - **Live Verified Tool Inventory (12)**:
-  - `holosol_claim_session`: Claim Universal 14-Chain RPC Session (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_chains`: List 14 Supported Blockchain Networks (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_quote`: Quote Dynamic RPC Credit Price (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_funnel`: Inspect Live x402 Conversion Funnel (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_rpc_call`: Execute 14-Chain JSON-RPC Call (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_pricing`: Get Live RPC Pricing & API Keys (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_fleet_stats`: Read Live Bare-Metal Fleet Telemetry (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_arena_games`: List Live Positive-EV Ecosystem Games (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_arena_allocate`: Compute Fractional-Kelly Arena Allocation (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_bridge_quote`: Compare Cross-Chain Bridge Quotes (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_read_x402_t22`: Verify On-Chain Token-2022 x402 Terms (annotations: MISSING `readOnlyHint`/`destructiveHint`)
-  - `holosol_rpc_quote`: Quote Dynamic RPC Price (Alias) (annotations: MISSING `readOnlyHint`/`destructiveHint`)
+  - `holosol_claim_session`: Claim Universal 14-Chain RPC Session (annotations: `readOnlyHint=False`, `destructiveHint=False`)
+  - `holosol_chains`: List 14 Supported Blockchain Networks (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_quote`: Quote Dynamic RPC Credit Price (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_funnel`: Inspect Live x402 Conversion Funnel (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_rpc_call`: Execute 14-Chain JSON-RPC Call (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_pricing`: Get Live RPC Pricing & API Keys (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_fleet_stats`: Read Live Bare-Metal Fleet Telemetry (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_arena_games`: List Live Positive-EV Ecosystem Games (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_arena_allocate`: Compute Fractional-Kelly Arena Allocation (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_bridge_quote`: Compare Cross-Chain Bridge Quotes (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_read_x402_t22`: Verify On-Chain Token-2022 x402 Terms (annotations: `readOnlyHint=True`, `destructiveHint=False`)
+  - `holosol_rpc_quote`: Quote Dynamic RPC Price (Alias) (annotations: `readOnlyHint=True`, `destructiveHint=False`)
 
