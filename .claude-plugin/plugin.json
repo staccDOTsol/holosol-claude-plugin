@@ -1,8 +1,8 @@
 {
   "name": "holosol-suite",
   "displayName": "Holosol Developer, AI, Lean 4 and Zoo Suite",
-  "version": "1.1.0",
-  "description": "Five non-custodial remote MCP servers, skills, and slash commands: Holosol 14-chain read-only RPC and telemetry, self-hosted AIChat.fyi open-weight models, Dunn Creative Services Lean 4 proofs, March Break forensic archive, and Waking Games Zoo genetics game. Informational only; not financial advice; never builds or signs crypto transactions.",
+  "version": "1.1.1",
+  "description": "Five first-party remote MCP servers, skills, and slash commands covering multi-chain read-only RPC telemetry, self-hosted open-weight AI models, formal Lean 4 proofs, historical blockchain research archives, and a Mendelian genetics game. Informational only; not financial or legal advice.",
   "author": {
     "name": "Dunn Creative Services",
     "url": "https://dcssquared.com"
