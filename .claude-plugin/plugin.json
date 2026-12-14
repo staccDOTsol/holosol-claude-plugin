@@ -9,6 +9,8 @@
   },
   "homepage": "https://holosol.xyz",
   "privacyPolicyUrl": "https://holosol.xyz/privacy",
+  "supportUrl": "https://github.com/staccDOTsol/holosol-claude-plugin/issues",
+  "documentationUrl": "https://github.com/staccDOTsol/holosol-claude-plugin#readme",
   "repository": "https://github.com/staccDOTsol/holosol-claude-plugin",
   "license": "MIT",
   "keywords": [
