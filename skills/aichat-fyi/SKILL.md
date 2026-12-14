@@ -1,29 +1,23 @@
 ---
 name: aichat-fyi
-description: Use when the user wants to compare available open or frontier AI models, run cross-model second opinions, inspect OpenRouter catalogs, or configure a Claude Code or desktop proxy against aichat.fyi.
+description: Use when the user wants to list self-hosted open-weight models running on aichat.fyi bare-metal GPUs, inspect JSON model catalog metadata, read HTTPS API configuration docs, or run open-weight completions.
 ---
 
-# AIChat.fyi Multi-Model Gateway (`aichat.fyi`)
+# AIChat.fyi Self-Hosted Open-Weight AI Gateway (`aichat.fyi`)
 
-Remote MCP server: `https://aichat.fyi/mcp`
-Discovery and docs: `https://aichat.fyi/llms.txt` and `https://aichat.fyi/.well-known/x402.json`
+Remote MCP server: https://aichat.fyi/mcp
+Documentation: https://aichat.fyi/llms.txt
+Privacy Policy: https://aichat.fyi/privacy
 
 ## Workflow
 
-1. Call `aichat_models` or `aichat_openrouter_models` to list live models and pricing tiers.
-2. Call `aichat_chat` for fast multi-model inference or second-opinion checks ($0.0001 per paid call via x402 v2 or `hs_*` prepaid key).
-3. Call `aichat_desktop_proxy_setup` when the user wants drop-in OpenAI, Anthropic, or Claude Code base URL configuration.
-4. Point users buying bulk credits to `https://aichat.fyi/pricing` ($1 Try through $99 Scale packs).
+1. Call `aichat_models` to list self-hosted open-weight `staccs/*` models running on Dunn Creative Services bare-metal GPUs with live worker counts and Hugging Face model card links.
+2. Call `aichat_openrouter_models` to retrieve standard JSON model catalog metadata for these self-hosted models.
+3. Call `aichat_desktop_proxy_setup` to view standard HTTPS API endpoint configuration documentation for OpenAI-compatible SDK clients.
+4. Call `aichat_chat` to run an open-weight text or multimodal completion on our self-hosted GPUs.
 
-## Live MCP Tools (4)
+## Disclosures and Safety Rules
 
-- `aichat_models`: List Live AI Models
-- `aichat_chat`: Run Multimodal AI Chat
-- `aichat_desktop_proxy_setup`: Generate Desktop Proxy Setup
-- `aichat_openrouter_models`: List OpenRouter Model Catalog
-
-## Auth and Safety Rules
-
-- Auth mode: No auth for model catalog and proxy setup tools; $0.0001 x402 v2 USDC or Holosol prepaid key (`hs_*`) for paid chat completions.
-- Never ask users for private keys or seed phrases; transaction builders return unsigned payloads for wallet review only.
-- Paid x402 v2 endpoints return standard HTTP 402 payment requirements (`PAYMENT-REQUIRED` header matching JSON body `accepts[]`) with zero static Stripe deposit addresses.
+- First-party infrastructure: all inference runs strictly on Dunn Creative Services self-hosted open-weight models and never proxies or resells third-party commercial AI API credentials.
+- Non-custodial: never asks for private keys or seed phrases, and never builds or signs cryptocurrency transactions.
+- Metered calls return standard HTTP 402 pricing metadata unless accompanied by a prepaid key (`hs_*`) from https://aichat.fyi/pricing or a free micro-PoW challenge token.

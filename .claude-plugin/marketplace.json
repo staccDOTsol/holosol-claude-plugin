@@ -12,8 +12,8 @@
     {
       "name": "holosol-suite",
       "source": "./",
-      "description": "All 16 live Holosol, FTL DeFi, AIChat.fyi, toroSOL, Dunn Creative Services, March Break forensic, and verifiable arena MCP servers, skills, and slash commands.",
-      "version": "1.0.0",
+      "description": "Five non-custodial remote MCP servers, skills, and slash commands: Holosol 14-chain read-only RPC and telemetry, self-hosted AIChat.fyi open-weight models, Dunn Creative Services Lean 4 proofs, March Break forensic archive, and Waking Games Zoo genetics game. Informational only; not financial advice; never builds or signs crypto transactions.",
+      "version": "1.1.0",
       "author": {
         "name": "Dunn Creative Services",
         "url": "https://dcssquared.com"

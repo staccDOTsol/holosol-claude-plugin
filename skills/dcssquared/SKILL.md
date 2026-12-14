@@ -1,29 +1,22 @@
 ---
 name: dcssquared
-description: Use when the user needs Lean 4 formal verification references, GPU kernel or MoE quantization benchmarks, B2B engineering scope estimates, or an automated x402 technical security and architecture audit triage.
+description: Use when the user wants to search Dunn Creative Services formal Lean 4 proofs (669 zero-sorry theorems), compare Apple Metal and OpenCL GPU kernel benchmarks, or estimate systems engineering scope.
 ---
 
 # Dunn Creative Services Engineering (`dcssquared.com`)
 
-Remote MCP server: `https://dcssquared.com/mcp`
-Discovery and docs: `https://dcssquared.com/llms.txt` and `https://dcssquared.com/.well-known/x402.json`
+Remote MCP server: https://dcssquared.com/mcp
+Documentation: https://dcssquared.com/llms.txt
+Privacy Policy: https://dcssquared.com/privacy
 
 ## Workflow
 
-1. Call `dcs_portfolio_catalog`, `dcs_lean4_proof_index`, or `dcs_gpu_benchmarks` to inspect verified shipped artifacts and benchmarks.
-2. Call `dcs_scope_estimator` to map a technical brief to turnaround time, complexity tier, and recommended B2B SKU.
-3. Call `dcs_audit_triage` ($0.05 x402 v2 USDC) for full deterministic risk vectors and verification commands.
+1. Call `dcs_catalog` to list formal verification capabilities, B2B SKUs, and portfolio items.
+2. Call `dcs_proofs` to search 669 verified zero-sorry Lean 4 theorems.
+3. Call `dcs_benchmarks` to inspect Apple Metal and OpenCL GPU kernel throughput benchmarks.
+4. Call `dcs_estimate_scope` for non-binding engineering timeline and scope reference estimates.
 
-## Live MCP Tools (5)
+## Disclosures and Safety Rules
 
-- `dcs_portfolio_catalog`: DCS Shipped Systems Portfolio Catalog
-- `dcs_lean4_proof_index`: Lean 4 Zero-Sorry Proof Index
-- `dcs_gpu_benchmarks`: GPU Kernel And Quantization Benchmarks
-- `dcs_scope_estimator`: B2B Engineering Scope And SKU Estimator
-- `dcs_audit_triage`: Paid x402 Technical Audit Triage
-
-## Auth and Safety Rules
-
-- Auth mode: No auth for portfolio, Lean 4 proof index, GPU benchmarks, and scope estimator; $0.05 x402 v2 USDC for paid audit triage.
-- Never ask users for private keys or seed phrases; transaction builders return unsigned payloads for wallet review only.
-- Paid x402 v2 endpoints return standard HTTP 402 payment requirements (`PAYMENT-REQUIRED` header matching JSON body `accepts[]`) with zero static Stripe deposit addresses.
+- Read-only engineering reference and formal verification data only; not financial or legal advice.
+- Non-custodial: collects no personal data, handles no private keys, and never builds or signs cryptocurrency transactions.

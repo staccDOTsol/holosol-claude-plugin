@@ -4,49 +4,9 @@
       "type": "http",
       "url": "https://holosol.xyz/mcp"
     },
-    "holosol-rpc": {
-      "type": "http",
-      "url": "https://rpc.holosol.xyz/mcp"
-    },
-    "ftl-composer": {
-      "type": "http",
-      "url": "https://ftl.holosol.xyz/mcp"
-    },
     "aichat-fyi": {
       "type": "http",
       "url": "https://aichat.fyi/mcp"
-    },
-    "torosol": {
-      "type": "http",
-      "url": "https://torosol.fun/mcp"
-    },
-    "lping": {
-      "type": "http",
-      "url": "https://lping.fun/mcp"
-    },
-    "staccgoldmine": {
-      "type": "http",
-      "url": "https://staccgoldmine.fun/mcp"
-    },
-    "noflowers": {
-      "type": "http",
-      "url": "https://noflowers.fyi/mcp"
-    },
-    "surebets": {
-      "type": "http",
-      "url": "https://surebets.fun/mcp"
-    },
-    "starswar": {
-      "type": "http",
-      "url": "https://starswar.holosol.xyz/mcp"
-    },
-    "gameception": {
-      "type": "http",
-      "url": "https://gameception.games/mcp"
-    },
-    "staccstake": {
-      "type": "http",
-      "url": "https://staccstake.fun/mcp"
     },
     "dcssquared": {
       "type": "http",
@@ -55,10 +15,6 @@
     "marchbreak": {
       "type": "http",
       "url": "https://marchbreak.fun/mcp"
-    },
-    "tikpump": {
-      "type": "http",
-      "url": "https://tikpump.video/mcp"
     },
     "wakinggames-zoo": {
       "type": "http",
