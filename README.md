@@ -73,6 +73,8 @@ Remote MCP servers listed in `.mcp.json` are submitted individually as Connector
 
 ## Privacy Policy and Data Security
 
+**Privacy Policy:** https://holosol.xyz/privacy
+
 ### Data Collection Practices
 
 This plugin contains only static Markdown skills, slash commands, and HTTPS MCP endpoint references in `.mcp.json`. The plugin package itself runs no local executable code, installs no npm or Python dependencies, and collects no local files, environment variables, or credentials from the user's machine.
@@ -101,6 +103,7 @@ Operational rate-limit counters expire automatically within minutes to 24 hours.
 - All 16 MCP endpoints enforce HTTPS TLS, strict fail-closed x402 v2 signature verification, and zero hardcoded credentials.
 - Publisher: Dunn Creative Services (`https://dcssquared.com`)
 - Documentation and Security Issues: `https://github.com/staccDOTsol/holosol-claude-plugin/issues`
+- Privacy Policy: `https://holosol.xyz/privacy`
 - Primary Portal: `https://holosol.xyz`
 
 ## License

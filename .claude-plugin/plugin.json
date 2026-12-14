@@ -8,6 +8,7 @@
     "url": "https://dcssquared.com"
   },
   "homepage": "https://holosol.xyz",
+  "privacyPolicyUrl": "https://holosol.xyz/privacy",
   "repository": "https://github.com/staccDOTsol/holosol-claude-plugin",
   "license": "MIT",
   "keywords": [
