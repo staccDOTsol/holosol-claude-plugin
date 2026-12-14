@@ -13,7 +13,7 @@
       "name": "holosol-suite",
       "source": "./",
       "description": "Five first-party remote MCP servers, skills, and slash commands covering multi-chain read-only RPC telemetry, self-hosted open-weight AI models, formal Lean 4 proofs, historical blockchain research archives, and a Mendelian genetics game. Informational only; not financial or legal advice.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": {
         "name": "Dunn Creative Services",
         "url": "https://dcssquared.com"
