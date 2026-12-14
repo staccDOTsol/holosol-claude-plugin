@@ -1,0 +1,24 @@
+{
+  "name": "holosol-suite",
+  "displayName": "Holosol SuperRPC and Web3 Agent Suite",
+  "version": "1.0.0",
+  "description": "All 16 live Holosol, FTL DeFi, AIChat.fyi, toroSOL, Dunn Creative Services, March Break forensic, and verifiable arena MCP servers, skills, and slash commands.",
+  "author": {
+    "name": "Dunn Creative Services",
+    "url": "https://dcssquared.com"
+  },
+  "homepage": "https://holosol.xyz",
+  "repository": "https://github.com/staccDOTsol/holosol-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "solana",
+    "evm",
+    "rpc",
+    "x402",
+    "a2a",
+    "defi",
+    "ai-agents",
+    "lean4",
+    "forensics"
+  ]
+}
